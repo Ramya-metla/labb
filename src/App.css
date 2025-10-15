@@ -1,0 +1,155 @@
+/* 💎 Sleek Modern App Theme — Blue + Purple + Neon Accents */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+}
+
+/* Main app container */
+.app {
+  width: 90%;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  padding: 2rem 2.5rem;
+  border-radius: 25px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+header h1 {
+  color: #1e40af;
+  margin-bottom: 1.2rem;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+/* Filter controls */
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.8rem;
+}
+
+label {
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 1rem;
+}
+
+/* Dropdown style */
+select {
+  padding: 0.6rem 1.2rem;
+  border-radius: 12px;
+  border: 2px solid #3b82f6;
+  background: #eff6ff;
+  font-size: 1rem;
+  color: #1e3a8a;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+select:hover {
+  background: #dbeafe;
+  border-color: #2563eb;
+}
+
+/* Buttons (category filters) */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+button {
+  padding: 0.6rem 1.3rem;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(135deg, #60a5fa, #3b82f6);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  color: white;
+  letter-spacing: 0.3px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+button:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+button.active {
+  background: linear-gradient(135deg, #7e22ce, #9333ea);
+  box-shadow: 0 6px 20px rgba(147, 51, 234, 0.4);
+}
+
+/* Product grid */
+.product-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+/* Product cards */
+.product-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.2rem;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border-color: #3b82f6;
+}
+
+/* Product text */
+.product-name {
+  font-weight: 700;
+  color: #1e3a8a;
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.product-category {
+  font-size: 0.95rem;
+  color: #6366f1;
+  margin-bottom: 0.4rem;
+}
+
+.product-price {
+  color: #059669;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* Empty message */
+main p {
+  color: #475569;
+  font-weight: 500;
+}
